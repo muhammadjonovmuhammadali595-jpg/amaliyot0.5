@@ -28,15 +28,23 @@
 
 .nav-list__item {
   display: flex;
-  gap: 21px;color: #17213C;
-  
+  gap: 21px;
+  color: white;
+}
+
+
+.nav-list {
+  color: white;
 }
 
 .empower-list{
   margin-left: 170px;
-  margin-top: 70px;
+ margin-top: 8%;
   font-size: 35px;
+  margin-bottom: 5%;
 }
+
+
 
 .empower-list__item{
   margin-top: 50px;
@@ -53,35 +61,34 @@
   padding: 10px 20px;
   margin-top: 20px;
     margin: 0 auto;
+    border: none;
 }
 
 
 .button-2{
   border-radius: 37px;
   padding: 10px 15px;
+  border-color: aqua;
+  color: aqua;
 }
 
 
 .div-1{
   background-color: azure;
-  padding: 10px;
-  margin-top: 90px;
+  padding: 40px 40px;
+  
+ 
 }
 
 .div-2{
   background-color: azure;
-  padding: 10px;
-  margin-top: 90px;
-
-
+  padding: 40px 40px;
+  
 }
 
 .div-3{
   background-color: rgb(49, 206, 206);
-  padding: 15px;
-  margin-top: 90px;
-
-
+  padding: 40px 40px;
 }
 
 
@@ -103,7 +110,7 @@
 
 .algin-list {
   text-align: center;
-  margin-top: 80px;
+  margin-top: 150px;
 }
 
 .section-2 {
@@ -152,14 +159,6 @@
   display: flex;
 }
 
-
- 
-
-
-
-
-
-
 .max-list {
   justify-content: center;
   align-items: center;
@@ -168,6 +167,8 @@
   background-color: aliceblue;
   padding: 60px 30px;
   margin-bottom: 58px;
+  gap: 55px;
+  display: flex;
 }
 
 
